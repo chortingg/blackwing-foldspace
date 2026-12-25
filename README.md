@@ -1,10 +1,10 @@
 # BLACKWING: Foldspace
 
-A multiplayer Dune sandbox you can play in your browser. Fly between worlds, explore the Imperium on foot, ride sandworms with friends or spend an evening in a club somewhere across the star chart.
+A multiplayer Dune fan game and 3D browser-based sandbox set in Frank Herbert's universe. Fly between worlds, explore the Imperium on foot, ride sandworms with friends or spend an evening in a club somewhere across the star chart.
 
 **[Play Foldspace](https://blackwing-flight-stark.robedigloo6.chatgpt.site/foldspace)** · [Original flight simulator](https://blackwing-flight-stark.robedigloo6.chatgpt.site)
 
-## The worlds
+## Planetary exploration and open-world travel
 
 The star chart spans several eras of Dune, with multiple planetary destinations, settlements and characters to visit. You can arrive by Guild transport, explore from orbit, fly down through the atmosphere and land wherever the terrain allows.
 
@@ -12,7 +12,7 @@ On Arrakis, head out into the erg, learn the sandwalk and call a maker with a th
 
 There are smaller things to discover along the way, from water rings at old ports and writings by Princess Irulan to the veterans' quarter, Alia's Regency and an audience with Edric, a third-stage Guild Navigator. Spice sight is available for certain journeys and flight trials.
 
-## Playing together
+## Multiplayer and co-op
 
 Multiplayer is a big part of Foldspace. Choose a character, pick a call sign and join a district. You can share your position, find friends across the worlds and send them a link to wherever you're hanging out.
 
@@ -22,13 +22,13 @@ Multiplayer is a big part of Foldspace. Choose a character, pick a call sign and
 - Play a Bene Gesserit Sister or acolyte and use the Voice. Training and Guild masks affect how characters respond.
 - Meet other players in settlements, visit clubs, dance or play games for stakes from your purse.
 
-## Ships and travel
+## Spaceflight and flight simulation
 
 Ornithopters are great for getting around locally. Guild couriers carry passengers, and Ixian no-ships offer another way to travel. Each can hover, cruise, land and switch camera views. You can also bail out by parachute and continue on foot.
 
 For longer journeys, board a heighliner and visit Edric's plotting station. There are orbital views, atmospheric approaches and courier trials for anyone who enjoys the flying itself.
 
-## Somewhere to hang out
+## Social worlds
 
 The clubs have shared music and a DJ booth that players can run. Everyone hears the same set, with individual volume controls. Bring friends, join the dance floor or take a seat at a games table.
 
