@@ -68,7 +68,7 @@ Foldspace is an ongoing personal project. There will be more improvements over t
 
 ## Remixing and credits
 
-Feel free to remix, adapt, build on or share my original contributions however you like. All I ask is that you credit **chortingg / BLACKWING: Foldspace** and link back to [this repository](https://github.com/chortingg/blackwing-foldspace).
+Remix it, modify it, take it in your own direction. Credit [BLACKWING: Foldspace (chortingg)](https://github.com/chortingg/blackwing-foldspace) in your version.
 
 Dune and its universe belong to their respective rights holders. This permission covers my original contributions; third-party assets, music and other material remain subject to their own rights and licences.
 
