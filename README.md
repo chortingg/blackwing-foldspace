@@ -12,6 +12,25 @@ On Arrakis, head out into the erg, learn the sandwalk and call a maker with a th
 
 There are smaller things to discover along the way, from water rings at old ports and writings by Princess Irulan to the veterans' quarter, Alia's Regency and an audience with Edric, a third-stage Guild Navigator. Spice sight is available for certain journeys and flight trials.
 
+### Worlds of Foldspace
+
+Ten destinations are currently available through the Guild star chart, spanning different periods of the Imperium.
+
+| Destination | Dune lore |
+| --- | --- |
+| **Arrakis** | The desert planet, home of the Fremen, sandworms and melange. |
+| **Caladan** | The ocean world and ancestral home of House Atreides. |
+| **Kaitain** | The imperial capital of House Corrino. |
+| **Salusa Secundus** | The harsh prison planet associated with the Sardaukar. |
+| **Giedi Prime** | The industrial homeworld of House Harkonnen. |
+| **Wallach IX** | The historic seat of the Bene Gesserit. |
+| **Tleilax** | Home of the Bene Tleilax and their biological engineering traditions. |
+| **The Sareer** | The desert preserve on Arrakis during the reign of Leto II. |
+| **Chapterhouse** | The later homeworld of the Bene Gesserit. |
+| **Ix** | The technological world associated with House Vernius and Ixian engineering. |
+
+Choose a destination from the Guild menu to travel there.
+
 ## Multiplayer and co-op
 
 Multiplayer is a big part of Foldspace. Choose a character, pick a call sign and join a district. You can share your position, find friends across the worlds and send them a link to wherever you're hanging out.
