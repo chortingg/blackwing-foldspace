@@ -1,5 +1,7 @@
 # BLACKWING: Foldspace
 
+![Riding a sandworm across Arrakis at sunset](IMG_5453.jpeg)
+
 A multiplayer Dune fan game and 3D browser-based sandbox set in Frank Herbert's universe. Fly between worlds, explore the Imperium on foot, ride sandworms with friends or spend an evening in a club somewhere across the star chart.
 
 **[Play Foldspace](https://blackwing-flight-stark.robedigloo6.chatgpt.site/foldspace)** · [Original flight simulator](https://blackwing-flight-stark.robedigloo6.chatgpt.site)
@@ -64,6 +66,19 @@ The Ixian instrument works and the House Vernius Mentat are tucked into this sid
 - Try the different camera perspectives, from cockpit views to first-person exploration.
 
 Environmental damage can persist until the district is restored or the game is reloaded.
+
+## Screenshots
+
+<table>
+<tr>
+<td width="50%"><img src="IMG_5452.jpeg" alt="Spacing Guild receiving bay" width="100%"><br>Spacing Guild receiving bay</td>
+<td width="50%"><img src="IMG_5454.jpeg" alt="House Atreides council chamber" width="100%"><br>House Atreides council chamber</td>
+</tr>
+<tr>
+<td width="50%"><img src="IMG_5455.jpeg" alt="Delta chart and interactive environment" width="100%"><br>Exploring the delta chart</td>
+<td width="50%"><img src="IMG_5456.jpeg" alt="Giedi Prime throne room" width="100%"><br>Giedi Prime throne room</td>
+</tr>
+</table>
 
 ## Getting around
 
