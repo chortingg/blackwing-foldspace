@@ -1,52 +1,83 @@
 # BLACKWING: Foldspace
 
-*A multiplayer sandbox set in the universe of Frank Herbert's Dune.*
+A multiplayer Dune sandbox you can play in your browser. Fly between worlds, explore the Imperium on foot, ride sandworms with friends or spend an evening in a club somewhere across the star chart.
 
-**[Play Foldspace](https://blackwing-flight-stark.robedigloo6.chatgpt.site/foldspace)**
+**[Play Foldspace](https://blackwing-flight-stark.robedigloo6.chatgpt.site/foldspace)** · [Original flight simulator](https://blackwing-flight-stark.robedigloo6.chatgpt.site)
 
-Take an ornithopter across the deserts of Arrakis, hitch a ride aboard a Guild heighliner or meet up with friends on another world. Foldspace is a browser-based Dune fan project built around exploration, flight and spending time together in the Imperium.
+## The worlds
 
-## Across the Imperium
+The star chart spans several eras of Dune, with multiple planetary destinations, settlements and characters to visit. You can arrive by Guild transport, explore from orbit, fly down through the atmosphere and land wherever the terrain allows.
 
-The star chart connects multiple worlds and locations across different eras of Dune. Travel between destinations aboard a heighliner, visit the Guild Navigator's plotting station, fly through orbit and descend into the atmosphere. Land your ship, step out and explore settlements on foot.
+On Arrakis, head out into the erg, learn the sandwalk and call a maker with a thumper. The worm riding has its own rhythm: set your hooks, build up speed, slide through turns and breach the sand. Crossing between settlements on a maker can even unlock a crysknife.
 
-Fly ornithopters, Guild couriers and Ixian no-ships, or cross the open erg on a sandworm. Learn the sandwalk, plant a thumper and master the maker hooks. Explore local districts, meet characters, collect water rings and crysknives, or try your hand at combat and training.
+There are smaller things to discover along the way, from water rings at old ports and writings by Princess Irulan to the veterans' quarter, Alia's Regency and an audience with Edric, a third-stage Guild Navigator. Spice sight is available for certain journeys and flight trials.
 
-## Bring a crew
+## Playing together
 
-Choose a character and call sign, join a public district and find other players across the star chart.
+Multiplayer is a big part of Foldspace. Choose a character, pick a call sign and join a district. You can share your position, find friends across the worlds and send them a link to wherever you're hanging out.
 
-- Meet up with friends, follow their travels and communicate through voice, public chat or whispers.
-- Board another player's spacecraft, fly together and swap between pilot and passenger.
-- Ride the same sandworm or take separate makers across the desert, breaching and carving through the dunes together.
-- Play as a Bene Gesserit Sister or acolyte and use the Voice, with different characters able to resist its effects.
-- Share district links so friends can join you wherever you end up.
+- Fly together in the same ship. Passengers can take the controls, and friends can board a flight already in progress.
+- Ride alongside another worm crew or share a maker. Coordinating turns and breaches is part of the fun.
+- Talk over optional voice chat, send public messages or whisper to someone in the roster.
+- Play a Bene Gesserit Sister or acolyte and use the Voice. Training and Guild masks affect how characters respond.
+- Meet other players in settlements, visit clubs, dance or play games for stakes from your purse.
 
-## After hours
+## Ships and travel
 
-Visit a club, join the dance floor or sit down for a table game. Players can take over the DJ booth and run a live music set for everyone in the district.
+Ornithopters are great for getting around locally. Guild couriers carry passengers, and Ixian no-ships offer another way to travel. Each can hover, cruise, land and switch camera views. You can also bail out by parachute and continue on foot.
 
-Private salons offer a quieter place to hang out, talk, watch videos together, share screens and host presentations. The Ixian instrument works and House Vernius Mentat are also available for those inclined towards the more technical pursuits of the Imperium.
+For longer journeys, board a heighliner and visit Edric's plotting station. There are orbital views, atmospheric approaches and courier trials for anyone who enjoys the flying itself.
 
-## Getting started
+## Somewhere to hang out
 
-Open [Foldspace](https://blackwing-flight-stark.robedigloo6.chatgpt.site/foldspace) in your browser.
+The clubs have shared music and a DJ booth that players can run. Everyone hears the same set, with individual volume controls. Bring friends, join the dance floor or take a seat at a games table.
+
+Private salons are available by invite. They have voice and text chat, synchronised videos, screen sharing, a shared presentation board and room lighting. You can host a film night, a discussion or a research session in the same space.
+
+The Ixian instrument works and the House Vernius Mentat are tucked into this side of the world, with tools for calculations, experiments and sharing results.
+
+## A few other things to try
+
+- Explore the local training rooms and weapons range.
+- Collect field equipment, water rings and different blades.
+- Experiment with shields, melange and the effects of a stone burner.
+- Visit characters and read the field notes scattered throughout the experience.
+- Try the different camera perspectives, from cockpit views to first-person exploration.
+
+Environmental damage can persist until the district is restored or the game is reloaded.
+
+## Getting around
 
 | Key | Action |
 | --- | --- |
+| W A S D | Move / steer |
 | M | Star chart |
-| P | Multiplayer |
-| T | Choose a craft |
+| P | Multiplayer and crew |
+| T | Craft picker |
 | J | Local map |
 | E | Interact |
+| V | Change view |
 | I | Field guide |
+| F | Full screen |
+
+The field guide covers the more specialised controls for flight, worm riding and multiplayer. A low-power rendering option is available, along with touchscreen controls.
+
+## Still in development
+
+Foldspace is an ongoing personal project. There will be more improvements over time, including refinements to the worlds, flight, multiplayer and the little details that make the Imperium feel lived in. Expect rough edges and changes as the project evolves.
+
+## Remixing and credits
+
+Feel free to remix, adapt, build on or share my original contributions however you like. All I ask is that you credit **chortingg / BLACKWING: Foldspace** and link back to [this repository](https://github.com/chortingg/blackwing-foldspace).
+
+Dune and its universe belong to their respective rights holders. This permission covers my original contributions; third-party assets, music and other material remain subject to their own rights and licences.
 
 ## BLACKWING Flight
 
-The original standalone flight simulator, featuring the F-22 Raptor and B-2 Spirit.
+The original standalone flight simulator, with the F-22 Raptor and B-2 Spirit, is available separately.
 
 [Play BLACKWING Flight](https://blackwing-flight-stark.robedigloo6.chatgpt.site)
 
 ---
 
-An unofficial Dune fan project inspired by the works of Frank Herbert. This repository is the showcase for the two hosted experiences.
+An unofficial fan project inspired by Frank Herbert's Dune. This repository documents and links to the hosted experiences.
